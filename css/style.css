@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background-color: #111;
+  color: #fff;
+  font-family: sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+.box {
+  text-align: center;
+  padding: 40px;
+  border-radius: 16px;
+  background: #222;
+}
+h1 {
+  color: #4499ff;
+  margin-bottom: 20px;
+}
