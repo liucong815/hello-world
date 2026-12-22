@@ -6,23 +6,32 @@
 <title>关于我</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
-body{background:#111;color:#fff;font-family:sans-serif;min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px;}
-.box{text-align:center;padding:40px;border-radius:16px;background:#222;max-width:420px;}
-h2{color:#4488ff;margin-bottom:16px;}
-p{color:#ccc;margin-bottom:24px;}
+body{background:#111;color:#fff;font-family:sans-serif;}
+.box{max-width:500px;margin:40px auto;padding:40px;text-align:center;border-radius:16px;background:#1c1c1c;}
+.avatar{width:90px;height:90px;border-radius:50%;background:#333;margin:0 auto 20px;display:flex;align-items:center;justify-content:center;font-size:36px;color:#888;}
+h2{color:#4488ff;margin-bottom:12px;}
+.bio{color:#ccc;line-height:1.8;margin-bottom:20px;}
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px;}
+.tag{padding:6px 14px;background:#333;border-radius:20px;font-size:13px;color:#aaa;}
 .nav{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;}
-.btn{padding:10px 20px;background:#333;color:#fff;text-decoration:none;border-radius:999px;transition:0.3s;}
-.btn:hover{background:#4488ff;transform:translateY(-2px);}
+.btn{padding:10px 20px;background:#333;color:#fff;text-decoration:none;border-radius:6px;}
+.btn:hover{background:#4488ff;}
 </style>
 </head>
 <body>
 <div class="box">
+  <div class="avatar">?</div>
   <h2>关于我</h2>
-  <p>在校学生，喜欢折腾新东西</p>
+  <p class="bio">热爱生活，喜欢探索，慢慢学习，持续记录。</p>
+  <div class="tags">
+    <span class="tag">热爱学习</span>
+    <span class="tag">喜欢探索</span>
+    <span class="tag">网页爱好者</span>
+  </div>
   <div class="nav">
-    <a class="btn" href="./index.html">首页</a>
-    <a class="btn" href="./hobby.html">爱好</a>
-    <a class="btn" href="./notes.html">随笔</a>
+    <a class="btn" href="./索引.html">首页</a>
+    <a class="btn" href="./爱好.html">爱好</a>
+    <a class="btn" href="./随笔.html">随笔</a>
   </div>
 </div>
 </body>
