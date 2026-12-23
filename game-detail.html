@@ -5,74 +5,80 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>游戏</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
-        }
-        body {
-            min-height: 100vh;
-            background: #000;
-            color: #fff;
-            padding: 40px 20px;
-        }
-        .box { max-width: 500px; margin: 0 auto; text-align: center; }
-        h1 {
-            color: #3b82f6;
-            font-size: 26px;
-            font-weight: 600;
-            margin-bottom: 26px;
-        }
-        .desc { color: #999; font-size: 15px; margin-bottom: 30px; }
-        .games { display: flex; flex-direction: column; gap: 16px; margin-bottom: 36px; }
-        .games a {
-            display: block;
-            background: #2a2a2a;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 12px;
-            padding: 16px 20px;
-            text-align: center;
-            font-size: 16px;
-        }
-        .games a:hover { background: #3a3a3a; }
-        .games .tag { display: block; font-size: 12px; color: #888; margin-bottom: 4px; }
-        .btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
-        .btns a {
-            background: #2a2a2a;
-            color: #fff;
-            text-decoration: none;
-            border-radius: 12px;
-            padding: 13px 26px;
-            font-size: 15px;
-        }
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif; }
+        body { min-height: 100vh; background: radial-gradient(600px 300px at 20% 0%, rgba(59,130,246,.18), transparent 60%), radial-gradient(600px 300px at 90% 20%, rgba(168,85,247,.16), transparent 60%), #0a0a0c; color: #fff; padding: 40px 20px 60px; position: relative; overflow-x: hidden; }
+        .wrap { max-width: 520px; margin: 0 auto; position: relative; z-index: 2; }
+        .note-float { position: fixed; top: 0; left: 0; z-index: 1; pointer-events: none; animation: fall linear infinite; opacity: .5; }
+        @keyframes fall { 0% { transform: translateY(-30px) rotate(0deg); } 100% { transform: translateY(110vh) rotate(360deg); } }
+        .head { text-align: center; margin-bottom: 34px; }
+        .head .icon { font-size: 34px; margin-bottom: 10px; }
+        h1 { font-size: 26px; font-weight: 600; letter-spacing: 2px; background: linear-gradient(90deg,#fff,#7fb3ff,#fff); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+        .head .sub { color: #888; font-size: 14px; margin-top: 10px; }
+        .head .line { width: 48px; height: 3px; border-radius: 3px; background: linear-gradient(90deg,#3b82f6,#a855f7); margin: 14px auto 0; }
+        .games { display: flex; flex-direction: column; gap: 14px; }
+        .games a { display: flex; align-items: center; gap: 16px; background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.1); border-radius: 16px; padding: 16px 18px; color: #fff; text-decoration: none; transition: all .25s; backdrop-filter: blur(6px); }
+        .games a:hover { background: rgba(255,255,255,.1); border-color: rgba(59,130,246,.5); transform: translateY(-3px); box-shadow: 0 10px 24px rgba(0,0,0,.35); }
+        .games .no { flex: 0 0 40px; height: 40px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg,#3b82f6,#a855f7); font-size: 16px; font-weight: 600; }
+        .games .info { flex: 1; text-align: left; }
+        .games .name { font-size: 16px; margin-bottom: 2px; }
+        .games .tag { font-size: 12px; color: #888; letter-spacing: 1px; }
+        .games .arrow { color: #666; font-size: 18px; }
+        .btns { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; margin-top: 38px; }
+        .btns a { background: rgba(255,255,255,.08); color: #ddd; text-decoration: none; border: 1px solid rgba(255,255,255,.14); border-radius: 12px; padding: 12px 24px; font-size: 15px; transition: all .2s; }
+        .btns a:hover { background: rgba(255,255,255,.14); color: #fff; }
     </style>
 </head>
 <body>
-    <div class="box">
+<div class="wrap">
+    <div class="head">
+        <div class="icon">🎮</div>
         <h1>游戏</h1>
-        <p class="desc">这里写你想介绍的游戏内容</p>
-
-        <div class="games">
-            <a href="https://val.qq.com/" target="_blank" rel="noopener">
-                <span class="tag">GAME</span>
-                无畏契约
-            </a>
-            <a href="https://hyrz.qq.com/" target="_blank" rel="noopener">
-                <span class="tag">GAME</span>
-                火影忍者
-            </a>
-            <a href="https://www.bilibili.com/" target="_blank" rel="noopener">
-                <span class="tag">GAME</span>
-                游戏大厅（预留）
-            </a>
-        </div>
-
-        <div class="btns">
-            <a href="./index.html">返回爱好</a>
-            <a href="./index.html">首页</a>
-        </div>
+        <div class="sub">常玩的几款游戏</div>
+        <div class="line"></div>
     </div>
+
+    <div class="games">
+        <a href="https://pvp.qq.com/" target="_blank" rel="noopener">
+            <div class="no">01</div>
+            <div class="info"><div class="name">王者荣耀</div><div class="tag">游戏</div></div>
+            <div class="arrow">→</div>
+        </a>
+        <a href="https://val.qq.com/" target="_blank" rel="noopener">
+            <div class="no">02</div>
+            <div class="info"><div class="name">无畏契约</div><div class="tag">游戏</div></div>
+            <div class="arrow">→</div>
+        </a>
+        <a href="https://hyrz.qq.com/" target="_blank" rel="noopener">
+            <div class="no">03</div>
+            <div class="info"><div class="name">火影忍者</div><div class="tag">游戏</div></div>
+            <div class="arrow">→</div>
+        </a>
+        <a href="https://www.bilibili.com/" target="_blank" rel="noopener">
+            <div class="no">04</div>
+            <div class="info"><div class="name">游戏大厅（预留）</div><div class="tag">跳转B站</div></div>
+            <div class="arrow">→</div>
+        </a>
+    </div>
+
+    <div class="btns">
+        <a href="./hobby.html">返回爱好</a>
+        <a href="./index.html">首页</a>
+    </div>
+</div>
+
+<script>
+    function createPad(){
+        const el = document.createElement('div');
+        el.className = 'note-float';
+        el.innerText = Math.random() > .5 ? '🎮' : '✨';
+        el.style.left = Math.random() * 100 + 'vw';
+        el.style.fontSize = (14 + Math.random() * 14) + 'px';
+        el.style.animationDuration = (7 + Math.random() * 6) + 's';
+        document.body.appendChild(el);
+        setTimeout(() => el.remove(), 14000);
+    }
+    for (let i = 0; i < 8; i++) createPad();
+    setInterval(createPad, 900);
+</script>
 </body>
 </html>
